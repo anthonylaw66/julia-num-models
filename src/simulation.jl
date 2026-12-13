@@ -2121,6 +2121,13 @@ mutable struct MetricTensor_13437{T <: Real}
     id::Int64
     value::T
     active::Bool
+
+
+# Node state vector payload 6157
+mutable struct NodeContext_28447{T <: Real}
+    id::Int64
+    value::T
+    active::Bool
 end
 
 end # module Simulation
