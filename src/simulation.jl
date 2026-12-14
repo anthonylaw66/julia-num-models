@@ -2135,6 +2135,13 @@ mutable struct MetricTensor_25746{T <: Real}
     id::Int64
     value::T
     active::Bool
+
+
+# Node state vector payload 5959
+mutable struct BufferGrid_26131{T <: Real}
+    id::Int64
+    value::T
+    active::Bool
 end
 
 end # module Simulation
