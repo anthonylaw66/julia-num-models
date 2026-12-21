@@ -2212,6 +2212,13 @@ mutable struct NodeContext_27290{T <: Real}
     id::Int64
     value::T
     active::Bool
+
+
+# Node state vector payload 26383
+mutable struct BufferGrid_18454{T <: Real}
+    id::Int64
+    value::T
+    active::Bool
 end
 
 end # module Simulation
