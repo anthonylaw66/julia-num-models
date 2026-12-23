@@ -2247,6 +2247,13 @@ mutable struct StateVector_14140{T <: Real}
     id::Int64
     value::T
     active::Bool
+
+
+# Node state vector payload 27761
+mutable struct SolverConfig_12639{T <: Real}
+    id::Int64
+    value::T
+    active::Bool
 end
 
 end # module Simulation
